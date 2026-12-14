@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "WAStarResearchGUI", "WAStarResearchGUI.vcxproj", "{B646738E-60A3-42AA-9D97-C5299E64A480}"
+EndProject
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "WAStarResearch", "WAStarResearch.vcxproj", "{C1202297-08E4-4F94-9D01-D889E158BA1C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Release|x64 = Release|x64
+		Debug|x64 = Debug|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B646738E-60A3-42AA-9D97-C5299E64A480}.Release|x64.ActiveCfg = Release|x64
+		{B646738E-60A3-42AA-9D97-C5299E64A480}.Release|x64.Build.0 = Release|x64
+		{B646738E-60A3-42AA-9D97-C5299E64A480}.Debug|x64.ActiveCfg = Debug|x64
+		{B646738E-60A3-42AA-9D97-C5299E64A480}.Debug|x64.Build.0 = Debug|x64
+		{C1202297-08E4-4F94-9D01-D889E158BA1C}.Release|x64.ActiveCfg = Release|x64
+		{C1202297-08E4-4F94-9D01-D889E158BA1C}.Release|x64.Build.0 = Release|x64
+		{C1202297-08E4-4F94-9D01-D889E158BA1C}.Debug|x64.ActiveCfg = Debug|x64
+		{C1202297-08E4-4F94-9D01-D889E158BA1C}.Debug|x64.Build.0 = Debug|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup><Filter Include="Source Files"><UniqueIdentifier>{1A68D210-EB92-4D6F-B911-A32AA9861DB2}</UniqueIdentifier></Filter><Filter Include="Header Files"><UniqueIdentifier>{0B2C8BB0-1E70-4507-8E5E-1E2A1B59A10D}</UniqueIdentifier></Filter></ItemGroup>
+  <ItemGroup><ClCompile Include="src\gui.cpp"><Filter>Source Files</Filter></ClCompile><ClCompile Include="src\process.cpp"><Filter>Source Files</Filter></ClCompile><ClInclude Include="src\process.hpp"><Filter>Header Files</Filter></ClInclude><ClInclude Include="src\protocol.hpp"><Filter>Header Files</Filter></ClInclude><None Include="config\proposal.ini"/></ItemGroup>
+</Project>

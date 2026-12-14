@@ -1,0 +1,18 @@
+WAStar Research Lab  |  Windows x64  |  Revision 2
+
+Extract the entire ZIP before running.
+
+For the paper on Visual Studio 2022, run BuildVS2022.bat first.
+You can also open WAStarResearch.sln and build Release x64.
+Without a local build the launchers use the included MinGW-w64 executables.
+
+1. QuickTest.bat       Offline test of the five modes.
+2. RunReview.bat       120 reviewer batches. Downloads maps once.
+3. ExportResults.bat   Collect the completed results into one ZIP.
+
+Use Start.bat option 7 if you also want all 648 original batches.
+RunGUI.bat opens the Raylib interface. Run GetMaps.bat before GUI Reviewer.
+For paper measurements, close the GUI and run the console launcher.
+Python 3.9+ is needed for the HTML reports and ZIP export only.
+
+See README.md for run folders, controls, verification and resume instructions.
